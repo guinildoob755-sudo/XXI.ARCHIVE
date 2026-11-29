@@ -39,7 +39,7 @@ export default function SplashScreen({ onFinish }) {
         }),
       ]),
 
-      // Maintenir l'écran visible
+      // animate 
         Animated.delay(1000),
 
         // animate the opacity of the subtitle
