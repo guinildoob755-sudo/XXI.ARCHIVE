@@ -3,6 +3,7 @@ import { StyleSheet, Text } from 'react-native';
 import { colors } from '../theme/colors';
 import { LinearGradient } from 'expo-linear-gradient';
 // définition du composant HomeScreen. Ce composant représente l'écran d'accueil de l'application. Il affiche un fond en dégradé et un titre.
+
 export default function HomeScreen({ navigation }) {
   return (
     <LinearGradient

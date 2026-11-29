@@ -1,10 +1,11 @@
+// import of necessary components from React Navigation and other files
 import { NavigationContainer } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import TabNavigator from './TabNavigator';
 import { colors } from '../theme/colors';
 import ImportScreen from '../screens/ImportScreen';
 
-
+// creation of a native stack navigator instance
 const Stack = createNativeStackNavigator();
 
 export default function AppNavigator() {
