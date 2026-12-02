@@ -4,6 +4,7 @@ import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import TabNavigator from './TabNavigator';
 import { colors } from '../theme/colors';
 import ImportScreen from '../screens/ImportScreen';
+import SignUpScreen from '../screens/SignUpScreen';
 
 // creation of a native stack navigator instance
 const Stack = createNativeStackNavigator();
@@ -26,6 +27,13 @@ export default function AppNavigator() {
           name="Import"
           component={ImportScreen}
           options={{ title: 'Importer' }}
+        />
+
+        <Stack.Screen
+          name="SignUp"
+          component={SignUpScreen}
+          options={{ title: 'SignUp' }}
+        
 />
       </Stack.Navigator>
     </NavigationContainer>

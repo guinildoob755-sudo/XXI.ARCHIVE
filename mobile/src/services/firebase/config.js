@@ -3,6 +3,7 @@ import { Platform } from 'react-native';
 import { getApp, getApps, initializeApp } from 'firebase/app';
 import { getAuth, initializeAuth, getReactNativePersistence } from 'firebase/auth';
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { getFirestore } from 'firebase/firestore';
 
 // import key from firebase 
 const firebaseConfig = {
@@ -17,6 +18,7 @@ const firebaseConfig = {
 //firebase init
 const isFirstInit = getApps().length === 0;
 const app = isFirstInit ? initializeApp(firebaseConfig) : getApp();
+const db = getFirestore(app);
 
 
 
@@ -51,4 +53,4 @@ if (Platform.OS === 'web') {
 
 // Export the Firebase app and authentication instances
 // so they can be used throughout the application.
-export { app, auth };
+export { app, auth, db };

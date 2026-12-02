@@ -9,15 +9,25 @@ import SplashScreen from './src/screens/SplashScreen';
 export default function App() {
   const [isLoading, setIsLoading] = useState(true);
 
-  return (
-     <>
-      <StatusBar style="light" />
-      {isLoading ? (
-        <SplashScreen onFinish={() => setIsLoading(false)} />
-      ) : (
-        <AppNavigator />
-      )}
-    </>
-  );
+  
+
+return (
+  <>
+    {/* Set the status bar appearance to light mode */}
+    <StatusBar style="light" />
+
+    {/* Display the splash screen while the application is loading */}
+    {isLoading ? (
+      <SplashScreen
+        // Update the loading state when the splash screen finishes
+        onFinish={() => setIsLoading(false)}
+      />
+    ) : (
+      // Once loading is complete, render the main application navigator
+      <AppNavigator />
+    )}
+  </>
+);
 }
+
 
